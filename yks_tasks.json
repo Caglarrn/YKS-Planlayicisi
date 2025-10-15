@@ -1,0 +1,54 @@
+[
+    {
+        "id": 42,
+        "date": "2025-10-24",
+        "exam_type": "TYT",
+        "subject": "Türkçe",
+        "topic": "Cümlede Anlam",
+        "tag": "Tekrar (Akıllı)",
+        "source": "",
+        "duration": "",
+        "question_count": "",
+        "description": "Cümlede Anlam - 10 Gün Tekrarı",
+        "completed": false
+    },
+    {
+        "id": 43,
+        "date": "2025-11-13",
+        "exam_type": "TYT",
+        "subject": "Türkçe",
+        "topic": "Cümlede Anlam",
+        "tag": "Tekrar (Akıllı)",
+        "source": "",
+        "duration": "",
+        "question_count": "",
+        "description": "Cümlede Anlam - 30 Gün Tekrarı",
+        "completed": false
+    },
+    {
+        "id": 59,
+        "date": "2025-10-24",
+        "exam_type": "TYT",
+        "subject": "Felsefe",
+        "topic": "Felsefe’nin Konusu",
+        "tag": "Tekrar (Akıllı)",
+        "source": "",
+        "duration": "",
+        "question_count": "",
+        "description": "Felsefe’nin Konusu - 10 Gün Tekrarı",
+        "completed": false
+    },
+    {
+        "id": 60,
+        "date": "2025-11-13",
+        "exam_type": "TYT",
+        "subject": "Felsefe",
+        "topic": "Felsefe’nin Konusu",
+        "tag": "Tekrar (Akıllı)",
+        "source": "",
+        "duration": "",
+        "question_count": "",
+        "description": "Felsefe’nin Konusu - 30 Gün Tekrarı",
+        "completed": false
+    }
+]
